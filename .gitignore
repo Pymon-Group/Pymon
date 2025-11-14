@@ -1,0 +1,70 @@
+# -------------------------
+# Python / Virtual Env
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pklz
+*.orig
+
+# Virtual envs
+venv/
+venv_build/
+env/
+.env/
+.venv/
+
+# -------------------------
+# IDE / Editor Junk
+# -------------------------
+*.code-workspace
+.idea/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# PyInstaller build artifacts
+# -------------------------
+build/
+dist/
+*.spec
+
+# PyInstaller temp folder created at runtime
+_Pymon_temp/
+temp/
+tmp/
+
+# Freeze logs (PyInstaller)
+*.manifest
+*.dll
+*.bak
+
+# -------------------------
+# Project assets (keep these)
+# -------------------------
+# NOTE: We *do not* ignore tilesets/, assets/, ui/, game/, data/
+# because they are source files.
+
+# Example of things to ignore inside tilesets:
+tilesets/**/*.xcf
+
+# -------------------------
+# Logs / crash dumps
+# -------------------------
+*.log
+*.err
+*.dump
+
+# -------------------------
+# Backup / temp files
+# -------------------------
+*.tmp
+*.swp
+*.swo
+*~
